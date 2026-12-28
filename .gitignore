@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Unused Vazirmatn font variants
+/src/vazirmatn-v33.003/Round-Dots/
+/src/vazirmatn-v33.003/misc/
+/src/vazirmatn-v33.003/fonts/ttf/
+/src/vazirmatn-v33.003/fonts/variable/
+/src/vazirmatn-v33.003/Vazirmatn-Variable-font-face.css
+/src/vazirmatn-v33.003/fonts/webfonts/Vazirmatn\[wght\].woff2
