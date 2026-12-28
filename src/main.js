@@ -1,3 +1,1 @@
-import './style.css';
-
-console.log('Quiz app initialized successfully!');
+import "./css/style.css";

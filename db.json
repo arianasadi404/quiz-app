@@ -1,0 +1,81 @@
+{
+  "categories": [
+    { "id": "linux", "title": "لینوکس" },
+    { "id": "windows", "title": "ویندوز" },
+    { "id": "office", "title": "آفیس" }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "category": "linux",
+      "difficulty": "easy",
+      "question": "کدام دستور برای مشاهده لیست فایل‌ها و پوشه‌ها در لینوکس استفاده می‌شود؟",
+      "options": ["cd", "ls", "pwd", "mkdir"],
+      "correct": 1
+    },
+    {
+      "id": "2",
+      "category": "linux",
+      "difficulty": "medium",
+      "question": "کدام دستور برای تغییر دسترسی (Permissions) فایل‌ها در لینوکس به کار می‌رود؟",
+      "options": ["chown", "chmod", "chgrp", "chrm"],
+      "correct": 1
+    },
+    {
+      "id": "3",
+      "category": "linux",
+      "difficulty": "hard",
+      "question": "کدام سیگنال در لینوکس برای متوقف کردن اجباری و آنی یک پروسس (Kill -9) ارسال می‌شود؟",
+      "options": ["SIGTERM", "SIGINT", "SIGKILL", "SIGHUP"],
+      "correct": 2
+    },
+    {
+      "id": "4",
+      "category": "windows",
+      "difficulty": "easy",
+      "question": "کلید میانبر برای باز کردن Task Manager در ویندوز کدام است؟",
+      "options": ["Ctrl + Shift + Esc", "Ctrl + Alt + Delete", "Win + X", "Alt + F4"],
+      "correct": 0
+    },
+    {
+      "id": "5",
+      "category": "windows",
+      "difficulty": "medium",
+      "question": "دستور بررسی و ترمیم فایل‌های سیستمی آسیب‌دیده در CMD ویندوز چیست؟",
+      "options": ["chkdsk", "sfc /scannow", "ipconfig /flushdns", "systeminfo"],
+      "correct": 1
+    },
+    {
+      "id": "6",
+      "category": "windows",
+      "difficulty": "hard",
+      "question": "کدام سرویس در ویندوز مسئول مدیریت و ثبت رویدادهای سیستم (System Logs) است؟",
+      "options": ["Event Log", "WinRM", "SysMain", "VSS"],
+      "correct": 0
+    },
+    {
+      "id": "7",
+      "category": "office",
+      "difficulty": "easy",
+      "question": "در نرم‌افزار Excel، کدام علامت برای شروع فرمول‌نویسی استفاده می‌شود؟",
+      "options": ["#", "@", "=", "$"],
+      "correct": 2
+    },
+    {
+      "id": "8",
+      "category": "office",
+      "difficulty": "medium",
+      "question": "در Word، کلید میانبر برای اعمال فاصله خطوط ۱.۵ (Line Spacing) چیست؟",
+      "options": ["Ctrl + 1", "Ctrl + 2", "Ctrl + 5", "Ctrl + Shift + L"],
+      "correct": 2
+    },
+    {
+      "id": "9",
+      "category": "office",
+      "difficulty": "hard",
+      "question": "در اکسل، کدام تابع برای جستجوی دوطرفه و انعطاف‌پذیرتر نسبت به VLOOKUP معرفی شده است؟",
+      "options": ["INDEX/MATCH", "XLOOKUP", "HLOOKUP", "LOOKUP"],
+      "correct": 1
+    }
+  ]
+}
